@@ -1,2 +1,2 @@
 # sharemi
-Repo for the SA818 Ham Advanced Radio Everything Multi-Interface
+Repo for the SA818 Hardware Agnostic Radio Everything Multi-Interface
